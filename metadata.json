@@ -1,0 +1,8 @@
+{
+  "name": "Val Salon London",
+  "description": "Premium hair and beauty services in Mile End, East London. Bespoke cuts, keratin smoothing, extensions, nails, and laser treatments.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
